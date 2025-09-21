@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Responsive Navbar</title>
+  </head>
+  <body class="bg-gray-100">
+    <div class="container mx-auto">
+      <!-- Navbar -->
+      <div class="navbar flex items-center justify-between px-3 py-2 bg-white">
+        <h2 class="text-2xl font-bold bg-gray-600 text-white p-2">beleasing</h2>
+
+        <!-- Hamburger Button (mobile) -->
+        <div class="md:hidden cursor-pointer" id="menu-btn">
+          <div class="w-7 bg-blue-900 h-1 m-1"></div>
+          <div class="w-7 bg-blue-900 h-1 m-1"></div>
+          <div class="w-7 bg-blue-900 h-1 m-1"></div>
+        </div>
+
+        <!-- Desktop Menu -->
+        <ul class="hidden md:flex gap-6 font-semibold md:mr-3">
+          <li><a href="#" class="hover:text-blue-600">Home</a></li>
+          <li><a href="#" class="hover:text-blue-600">About</a></li>
+          <li><a href="#" class="hover:text-blue-600">Services</a></li>
+          <li><a href="#" class="hover:text-blue-600">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Mobile Menu (hidden by default) -->
+      <ul
+        class="hidden flex-col gap-4 font-semibold bg-white shadow-md p-4 md:hidden"
+        id="mobile-menu"
+      >
+        <li><a href="#" class="hover:text-blue-600">Home</a></li>
+        <li><a href="#" class="hover:text-blue-600">About</a></li>
+        <li><a href="#" class="hover:text-blue-600">Services</a></li>
+        <li><a href="#" class="hover:text-blue-600">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- herosectino
+      -->
+    <div
+      class="bg-[url(campbell-3ZUsNJhi_Ik-unsplash.jpg)] h-screen bg-cover bg-no-repeat bg-center border flex-col content-center text-white p-10 relative"
+    >
+      <div class="absolute inset-0 bg-black/50"></div>
+      <div class="relative z-10">
+        <h1 class="text-3xl font-bold mb-10 md:w-xl">
+          WE'LL FIND FOR YOU THE BEST CAR FOR LEASING
+        </h1>
+        <button class="bg-gray-800 p-2 mb-10">CHECK YOUR CAR</button>
+        <ol class="font-bold md:w-xl">
+          <hr />
+          <li class="m-1">1. CHOOSE FROM 1,200 NEW CARS</li>
+          <hr />
+          <li class="m-1">2. CHOOSE EQUIPMENT</li>
+          <hr />
+          <li class="m-1">3. CONTACT US</li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- product list  -->
+
+    <div
+      class="flex flex-col gap-6 p-10 justify-center items-center md:flex-row"
+    >
+      <!-- Card 1 -->
+      <div
+        class="p-4 flex flex-col items-center text-center hover:cursor-pointer transition-transform duration-300 hover:-translate-y-2"
+      >
+        <img
+          class="w-xs object-contain"
+          src="https://images.unsplash.com/photo-1524102724373-bcf6ed410592?q=80&w=1155&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt=""
+        />
+        <h2 class="mt-2 font-bold text-lg">SEDAN</h2>
+        <p class="text-gray-600">
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Natus, modi.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div
+        class="p-4 flex flex-col items-center text-center hover:cursor-pointer transition-transform duration-300 hover:-translate-y-2"
+      >
+        <img
+          class="w-xs object-contain"
+          src="https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt=""
+        />
+        <h2 class="mt-2 font-bold text-lg">HATCHBACK</h2>
+        <p class="text-gray-600">
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Natus, modi.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div
+        class="p-4 flex flex-col items-center text-center hover:cursor-pointer transition-transform duration-300 hover:-translate-y-2"
+      >
+        <img
+          class="w-xs object-contain"
+          src="https://images.unsplash.com/photo-1546614042-7df3c24c9e5d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt=""
+        />
+        <h2 class="mt-2 font-bold text-lg">COMBI</h2>
+        <p class="text-gray-600">
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Natus, modi.
+        </p>
+      </div>
+
+      <!-- Card 4 -->
+      <div
+        class="p-4 flex flex-col items-center text-center hover:cursor-pointer transition-transform duration-300 hover:-translate-y-2"
+      >
+        <img
+          class="w-xs object-contain"
+          src="https://images.unsplash.com/photo-1579508542697-bb18e7d9aeaa?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt=""
+        />
+        <h2 class="mt-2 font-bold text-lg">SUV</h2>
+        <p class="text-gray-600">
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Natus, modi.
+        </p>
+      </div>
+    </div>
+
+    <div
+      class="p-10 bg-gray-300 h-xs md:flex md:flex-col md:justify-center md:items-center"
+    >
+      <h1 class="text-xl font-bold mb-4">CHOOSE FROM 1,200 NEW CARS</h1>
+      <button class="px-10 py-2 bg-white hover:bg-gray-100 font-semibold">
+        SEE ALL
+      </button>
+    </div>
+
+    <div class="mt-10 md:grid md:grid-cols-2">
+      <div
+        class="h-96 mx-10 bg-cover bg-no-repeat bg-center bg-[url(https://images.unsplash.com/photo-1549927681-0b673b8243ab?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)] flex-col place-content-end"
+      >
+        <h1 class="text-white ml-3 text-xl">AUDI LITORA NEC AMET</h1>
+        <p class="ml-3 text-white">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perferendis,
+          laudantium?
+        </p>
+      </div>
+      <div
+        class="h-96 mx-10 bg-cover bg-no-repeat bg-center bg-[url(https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)] flex-col place-content-end mt-10 md:mt-0"
+      >
+        <h1 class="text-white ml-3 text-xl">AUDI LITORA NEC AMET</h1>
+        <p class="ml-3 text-white">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perferendis,
+          laudantium?
+        </p>
+      </div>
+    </div>
+
+    <!-- grid -->
+    <div class="grid grid-cols-2 mt-10 mx-10 gap-2">
+      <div class="h-32 md:flex md:justify-center">
+        <img class="object-cover h-full" src="pngwing.com (1).png" alt="" />
+      </div>
+      <div class="h-32 md:flex md:justify-center">
+        <img class="object-cover h-full" src="pngwing.com (2).png" alt="" />
+      </div>
+      <div class="h-32 md:flex md:justify-center">
+        <img class="object-cover h-full" src="pngwing.com (3).png" alt="" />
+      </div>
+      <div class="h-32 md:flex md:justify-center">
+        <img class="object-cover h-full" src="pngwing.com (4).png" alt="" />
+      </div>
+      <div class="h-32 md:flex md:justify-center">
+        <img class="object-cover h-full" src="pngwing.com (5).png" alt="" />
+      </div>
+      <div class="h-32 md:flex md:justify-center">
+        <img class="object-cover h-full" src="pngwing.com.png" alt="" />
+      </div>
+    </div>
+
+    <!-- footer -->
+    <footer class="bg-gray-800 text-white h-80 mt-10 p-10">
+      <div class="flex justify-between items-center">
+        <h1 class="text-2xl md:text-5xl">beleasing</h1>
+        <h1 class="text-lg md:text-4xl">Luxury cars for you</h1>
+      </div>
+
+      <ul class="mt-10 flex-col text-left">
+        <li>About</li>
+        <li>Contact</li>
+        <li>Accessibility</li>
+        <li>Careers</li>
+        <li>Request brochure</li>
+      </ul>
+    </footer>
+
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>
